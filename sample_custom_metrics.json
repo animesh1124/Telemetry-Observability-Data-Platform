@@ -1,0 +1,19 @@
+[
+  {
+    "metric_timestamp": "2026-03-31T10:00:00Z",
+    "service": "airflow",
+    "namespace": "Custom/Application",
+    "metric_name": "dag_runtime_seconds",
+    "statistic": "Value",
+    "unit": "Seconds",
+    "value": 124.4,
+    "resource_id": "daily_ingestion_dag",
+    "dimensions": {
+      "Environment": "prod",
+      "Team": "data-platform"
+    },
+    "metadata": {
+      "source": "application_exporter"
+    }
+  }
+]
